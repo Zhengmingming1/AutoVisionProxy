@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# User config (contains API keys and tokens)
+.env
+
+# Build artifacts
+.build/
+dist/
+*.pkg
+
+# Built app binary (source is in macapp/)
+AutoVisionProxy.app/
+
+# User data directories
+backups/
+data/
+logs/
+
+# Node.js
+node_modules/
+
+# Claude Code project config
+.claude/
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
